@@ -6,7 +6,7 @@ npm install --save ng2-cookies
 code .
 ng serve
 ```
-And edited the `app.component.html` to be like this:
+Edit the `app.component.html` to be like this:
 ```html
 <h1>
   {{title}}
@@ -58,8 +58,7 @@ And edited the `app.component.html` to be like this:
   </tfoot>
 </table>
 ```
-
-And the `app.component.ts` to be like that:
+Edit the `app.component.ts` to be like that:
 ```typescript
 import { Component } from '@angular/core';
 import { Cookie } from 'ng2-cookies';
@@ -108,3 +107,4 @@ export class AppComponent {
   }
 }
 ```
+Open your browser and navigate to http://localhost:4200/
